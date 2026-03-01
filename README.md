@@ -1,2 +1,3 @@
-# server-container
-Docker image for the TASBox dedicated server
+# TASBox Docker Image
+
+Docker image for the TASBox dedicated server.
